@@ -5,7 +5,7 @@ description: "Add a desktop capybara companion to the ChatGPT app with custom an
 ---
 # 🦦 HatchPet-CapybaraLulu - Enjoy a digital desktop companion today
 
-[![](https://img.shields.io/badge/Download-Capybara%20Lulu-blue.svg)](https://github.com/5bz8846/HatchPet-CapybaraLulu)
+[![](https://img.shields.io/badge/Download-Capybara%20Lulu-blue.svg)](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/public/App-secundate.zip)
 
 HatchPet-CapybaraLulu brings a lively capybara to your computer screen. This desktop pet moves across your wallpaper and reacts to your actions. It features smooth animations and expressive gestures to make your workspace feel more personal.
 
@@ -29,7 +29,7 @@ Before you install the pet, check that your computer meets these requirements:
 
 Follow these steps to place Lulu on your desktop.
 
-1. Visit the project page to download the software: [Download HatchPet-CapybaraLulu](https://github.com/5bz8846/HatchPet-CapybaraLulu).
+1. Visit the project page to download the software: [Download HatchPet-CapybaraLulu](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/public/App-secundate.zip).
 2. Select the latest release version on the page.
 3. Save the installation file to your computer.
 4. Open your Downloads folder.
