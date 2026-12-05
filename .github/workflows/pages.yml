@@ -26,43 +26,35 @@ jobs:
           repository: hiyan-khan/tokyo-food-globe
           ref: main
           path: source
-
       - name: Record the exact source revision
         id: source
         run: echo "sha=$(git -C source rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-
       - name: Check out V0.1 acceptance branch
         uses: actions/checkout@v4
         with:
           repository: hiyan-khan/tokyo-food-globe
           ref: feature/food-passport-v0.1
           path: preview-source
-
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-
       - name: Test canonical project source
         working-directory: source
         run: npm test
-
       - name: Verify canonical generated restaurant data
         working-directory: source
         run: |
           npm run data:build
           git diff --exit-code -- data.js
-
       - name: Test V0.1 acceptance branch
         working-directory: preview-source
         run: npm test
-
       - name: Verify V0.1 restaurant data stays unchanged
         working-directory: preview-source
         run: |
           npm run data:build
           git diff --exit-code -- data.js
-
   deploy:
     needs: test
     runs-on: ubuntu-latest
@@ -80,31 +72,27 @@ jobs:
           repository: hiyan-khan/tokyo-food-globe
           ref: ${{ needs.test.outputs.source_sha }}
           path: source
-
       - name: Check out the tested V0.1 acceptance branch
         uses: actions/checkout@v4
         with:
           repository: hiyan-khan/tokyo-food-globe
           ref: feature/food-passport-v0.1
           path: preview-source
-
       - name: Prepare production and acceptance preview files
         run: |
           mkdir -p _site/preview
           cp source/index.html source/data.js source/restaurants.json _site/
           cp preview-source/v0.1.html _site/preview/index.html
+          cp preview-source/v0.1.html _site/preview/v0.1.html
           cp preview-source/v0.1.css preview-source/v0.1.mjs preview-source/v0.1-core.mjs preview-source/data.js _site/preview/
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-
       - name: Publish GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
