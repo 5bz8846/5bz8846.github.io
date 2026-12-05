@@ -85,6 +85,7 @@ jobs:
           cp preview-source/v0.1.html _site/preview/index.html
           cp preview-source/v0.1.html _site/preview/v0.1.html
           cp preview-source/v0.1.css preview-source/v0.1.mjs preview-source/v0.1-core.mjs preview-source/data.js _site/preview/
+          cp preview-source/taxonomy.json _site/preview/taxonomy.json
           # Add a cache-isolated acceptance URL while keeping the original path available.
           sed -e 's#v0.1.css?fp=fp6#v0.1-r2.css?fp=fp6#' \
               -e 's#data.js?fp=fp6#data-r2.js?fp=fp6#' \
