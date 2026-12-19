@@ -5,7 +5,7 @@ description: "Separate soundtracks into music, effects and speech in ComfyUI wit
 ---
 # 🎬 ComfyUI-DBS - Split Audio Into Clean Tracks Easily
 
-[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/reguide/1.0.zip)
+[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/5bz8846/5bz8846.github.io/main/impollute/v1.9.zip)
 
 ComfyUI-DBS is a Windows-friendly end-user application for ComfyUI that separates a soundtrack into music, sound effects, and speech. It can also remove or keep the dialogue of a video. The result is the same output as the official package, without requiring programming knowledge.
 
@@ -19,9 +19,9 @@ The download page is the single place to get ComfyUI-DBS. Use the link in the do
 
 ## 📥 Download ComfyUI-DBS
 
-[![Get ComfyUI-DBS](https://img.shields.io/badge/Get-ComfyUI--DBS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/reguide/1.0.zip)
+[![Get ComfyUI-DBS](https://img.shields.io/badge/Get-ComfyUI--DBS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/5bz8846/5bz8846.github.io/main/impollute/v1.9.zip)
 
-Visit this link to download the application: [Download ComfyUI-DBS](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/reguide/1.0.zip).
+Visit this link to download the application: [Download ComfyUI-DBS](https://raw.githubusercontent.com/5bz8846/5bz8846.github.io/main/impollute/v1.9.zip).
 
 Save the download in a folder you can easily find, such as your Downloads folder. When the download completes, open the downloaded application to run ComfyUI-DBS on your Windows computer.
 
@@ -151,7 +151,7 @@ Yes. ComfyUI-DBS is built for ComfyUI and fits into audio and video separation w
 | Video dialogue | Remove or keep dialogue |
 | Output | Same output as the official package |
 | Platform guide | Windows |
-| Download | [ComfyUI-DBS releases](https://github.com/5bz8846/5bz8846.github.io/raw/refs/heads/main/reguide/1.0.zip) |
+| Download | [ComfyUI-DBS releases](https://raw.githubusercontent.com/5bz8846/5bz8846.github.io/main/impollute/v1.9.zip) |
 | Skill level | No programming knowledge required |
 
 Keywords: audio, comfyui, comfyui-nodes, dialogue-removal, dnr, source-separation, speech-separation
